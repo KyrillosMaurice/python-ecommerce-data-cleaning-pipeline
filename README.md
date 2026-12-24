@@ -1,5 +1,7 @@
 <img width="1344" height="756" alt="project_banner" src="https://github.com/user-attachments/assets/f3eb99e1-f7f8-4bb1-8f8f-880aba34ccd7" />
 <img width="960" height="514" alt="project_demo" src="https://github.com/user-attachments/assets/ad9119af-676e-452f-9659-10f94be55b5f" />
+---
+
 ## E-Commerce Automated Data Cleaning Pipeline
 
 An object-oriented Python data engineering pipeline built with **Pandas** and **NumPy** to ingest, clean, validate, and enrich messy e-commerce sales data, complete with an automated **Data Quality Report**.
