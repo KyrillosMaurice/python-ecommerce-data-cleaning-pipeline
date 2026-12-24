@@ -2,6 +2,8 @@
 
 An object-oriented Python data engineering pipeline built with **Pandas** and **NumPy** to ingest, clean, validate, and enrich messy e-commerce sales data, complete with an automated **Data Quality Report**.
 
+<img width="960" height="514" alt="project_demo" src="https://github.com/user-attachments/assets/ad9119af-676e-452f-9659-10f94be55b5f" />
+
 ---
 
 ## Key Features
