@@ -1,0 +1,647 @@
+order_id,customer_id,order_date,category,price,quantity,payment_method,was_negative_qty,total_amount,order_year,order_month,day_of_week,order_tier
+ORD-1002,106,2025-01-15,Beauty,368.68,1,Cash,False,368.68,2025,January,Wednesday,Medium Value
+ORD-1004,156,2025-01-15,Electronics,86.45,2,Credit Card,False,172.9,2025,January,Wednesday,Medium Value
+ORD-1006,111,2025-03-20,Electronics,38.46,2,Paypal,False,76.92,2025,March,Thursday,Low Value
+ORD-1007,115,2025-02-15,Clothing,434.43,1,Paypal,False,434.43,2025,February,Saturday,Medium Value
+ORD-1008,307,2025-03-20,Home & Kitchen,304.55,2,Paypal,False,609.1,2025,March,Thursday,High Value
+ORD-1010,216,2025-02-15,Electronics,20.09,1,Credit Card,False,20.09,2025,February,Saturday,Low Value
+ORD-1011,327,2025-02-15,Unknown,485.26,3,Paypal,False,1455.78,2025,February,Saturday,High Value
+ORD-1012,304,2025-04-25,Home & Kitchen,417.9,1,Paypal,False,417.9,2025,April,Friday,Medium Value
+ORD-1013,234,2025-03-20,Electronics,114.05,1,Credit Card,False,114.05,2025,March,Thursday,Low Value
+ORD-1014,327,2025-04-25,Electronics,99.09,3,Credit Card,False,297.27,2025,April,Friday,Medium Value
+ORD-1015,210,2025-02-15,Electronics,99.87,2,Cash,False,199.74,2025,February,Saturday,Medium Value
+ORD-1016,150,2025-01-15,Unknown,159.08,2,Credit Card,False,318.16,2025,January,Wednesday,Medium Value
+ORD-1017,300,2025-02-15,Unknown,267.13,1,Credit Card,False,267.13,2025,February,Saturday,Medium Value
+ORD-1018,259,2025-04-25,Home & Kitchen,221.65,1,Credit Card,False,221.65,2025,April,Friday,Medium Value
+ORD-1019,174,2025-03-20,Electronics,152.7,1,Paypal,False,152.7,2025,March,Thursday,Medium Value
+ORD-1022,314,2025-03-20,Home & Kitchen,153.15,4,Paypal,False,612.6,2025,March,Thursday,High Value
+ORD-1025,299,2025-04-25,Beauty,394.74,2,Credit Card,False,789.48,2025,April,Friday,High Value
+ORD-1026,144,2025-03-20,Unknown,107.84,3,Paypal,False,323.52,2025,March,Thursday,Medium Value
+ORD-1028,158,2025-01-15,Home & Kitchen,300.28,2,Credit Card,False,600.56,2025,January,Wednesday,High Value
+ORD-1029,231,2025-01-15,Unknown,32.76,2,Paypal,False,65.52,2025,January,Wednesday,Low Value
+ORD-1031,294,2025-01-15,Electronics,93.56,1,Credit Card,False,93.56,2025,January,Wednesday,Low Value
+ORD-1032,256,2025-03-20,Clothing,41.88,2,Cash,True,83.76,2025,March,Thursday,Low Value
+ORD-1033,332,2025-03-20,Electronics,248.84,1,Credit Card,False,248.84,2025,March,Thursday,Medium Value
+ORD-1034,256,2025-02-15,Electronics,483.16,1,Credit Card,False,483.16,2025,February,Saturday,Medium Value
+ORD-1035,197,2025-02-15,Clothing,406.11,2,Paypal,False,812.22,2025,February,Saturday,High Value
+ORD-1036,325,2025-01-15,Clothing,159.26,3,Credit Card,False,477.78,2025,January,Wednesday,Medium Value
+ORD-1038,304,2025-02-15,Home & Kitchen,345.27,3,Paypal,False,1035.81,2025,February,Saturday,High Value
+ORD-1039,178,2025-02-15,Home & Kitchen,225.67,1,Paypal,False,225.67,2025,February,Saturday,Medium Value
+ORD-1040,223,2025-03-20,Electronics,69.8,2,Cash,False,139.6,2025,March,Thursday,Low Value
+ORD-1043,317,2025-01-15,Electronics,455.57,2,Paypal,False,911.14,2025,January,Wednesday,High Value
+ORD-1044,103,2025-02-15,Home & Kitchen,136.8,1,Paypal,False,136.8,2025,February,Saturday,Low Value
+ORD-1047,236,2025-01-15,Electronics,248.84,1,Paypal,False,248.84,2025,January,Wednesday,Medium Value
+ORD-1051,195,2025-02-15,Unknown,389.82,1,Credit Card,False,389.82,2025,February,Saturday,Medium Value
+ORD-1052,311,2025-01-15,Clothing,470.35,1,Credit Card,False,470.35,2025,January,Wednesday,Medium Value
+ORD-1055,242,2025-02-15,Electronics,461.72,1,Credit Card,False,461.72,2025,February,Saturday,Medium Value
+ORD-1056,131,2025-01-15,Beauty,275.92,3,Cash,False,827.76,2025,January,Wednesday,High Value
+ORD-1057,127,2025-03-20,Home & Kitchen,106.03,4,Cash,False,424.12,2025,March,Thursday,Medium Value
+ORD-1058,121,2025-02-15,Home & Kitchen,32.16,2,Paypal,False,64.32,2025,February,Saturday,Low Value
+ORD-1059,332,2025-01-15,Beauty,169.41,4,Credit Card,False,677.64,2025,January,Wednesday,High Value
+ORD-1061,158,2025-01-15,Electronics,142.96,2,Credit Card,True,285.92,2025,January,Wednesday,Medium Value
+ORD-1062,189,2025-01-15,Beauty,416.08,1,Credit Card,False,416.08,2025,January,Wednesday,Medium Value
+ORD-1064,298,2025-01-15,Clothing,147.66,3,Credit Card,False,442.98,2025,January,Wednesday,Medium Value
+ORD-1065,205,2025-03-20,Beauty,275.92,1,Credit Card,True,275.92,2025,March,Thursday,Medium Value
+ORD-1066,284,2025-01-15,Clothing,79.05,4,Cash,False,316.2,2025,January,Wednesday,Medium Value
+ORD-1067,125,2025-03-20,Clothing,403.08,1,Credit Card,False,403.08,2025,March,Thursday,Medium Value
+ORD-1069,237,2025-03-20,Clothing,493.57,1,Paypal,True,493.57,2025,March,Thursday,Medium Value
+ORD-1072,110,2025-03-20,Clothing,12.71,4,Credit Card,False,50.84,2025,March,Thursday,Low Value
+ORD-1073,304,2025-02-15,Clothing,409.58,2,Credit Card,False,819.16,2025,February,Saturday,High Value
+ORD-1074,280,2025-04-25,Electronics,356.36,1,Credit Card,False,356.36,2025,April,Friday,Medium Value
+ORD-1075,299,2025-01-15,Clothing,367.21,2,Credit Card,False,734.42,2025,January,Wednesday,High Value
+ORD-1077,167,2025-04-25,Electronics,46.28,5,Paypal,False,231.4,2025,April,Friday,Medium Value
+ORD-1078,338,2025-01-15,Clothing,185.65,2,Paypal,False,371.3,2025,January,Wednesday,Medium Value
+ORD-1079,194,2025-01-15,Clothing,66.78,5,Credit Card,False,333.9,2025,January,Wednesday,Medium Value
+ORD-1081,302,2025-01-15,Clothing,315.42,2,Credit Card,False,630.84,2025,January,Wednesday,High Value
+ORD-1083,164,2025-01-15,Unknown,41.14,1,Credit Card,False,41.14,2025,January,Wednesday,Low Value
+ORD-1084,148,2025-03-20,Home & Kitchen,162.38,1,Cash,False,162.38,2025,March,Thursday,Medium Value
+ORD-1085,274,2025-04-25,Clothing,169.34,3,Credit Card,False,508.02,2025,April,Friday,High Value
+ORD-1086,151,2025-03-20,Electronics,367.51,3,Cash,False,1102.53,2025,March,Thursday,High Value
+ORD-1088,315,2025-01-15,Electronics,444.73,1,Credit Card,False,444.73,2025,January,Wednesday,Medium Value
+ORD-1091,156,2025-03-20,Clothing,359.49,1,Paypal,False,359.49,2025,March,Thursday,Medium Value
+ORD-1092,146,2025-03-20,Electronics,382.78,2,Credit Card,False,765.56,2025,March,Thursday,High Value
+ORD-1093,258,2025-02-15,Home & Kitchen,285.03,2,Credit Card,False,570.06,2025,February,Saturday,High Value
+ORD-1094,332,2025-01-15,Electronics,387.77,2,Cash,False,775.54,2025,January,Wednesday,High Value
+ORD-1096,341,2025-03-20,Clothing,266.14,3,Credit Card,False,798.42,2025,March,Thursday,High Value
+ORD-1097,125,2025-03-20,Home & Kitchen,219.5,1,Credit Card,False,219.5,2025,March,Thursday,Medium Value
+ORD-1101,183,2025-01-15,Unknown,321.84,1,Credit Card,False,321.84,2025,January,Wednesday,Medium Value
+ORD-1102,151,2025-02-15,Home & Kitchen,164.03,2,Paypal,False,328.06,2025,February,Saturday,Medium Value
+ORD-1103,204,2025-03-20,Electronics,259.2,1,Credit Card,False,259.2,2025,March,Thursday,Medium Value
+ORD-1104,302,2025-02-15,Electronics,248.84,2,Credit Card,False,497.68,2025,February,Saturday,Medium Value
+ORD-1107,260,2025-04-25,Clothing,380.22,1,Credit Card,False,380.22,2025,April,Friday,Medium Value
+ORD-1108,277,2025-01-15,Unknown,122.11,2,Credit Card,False,244.22,2025,January,Wednesday,Medium Value
+ORD-1109,265,2025-04-25,Clothing,47.72,3,Paypal,False,143.16,2025,April,Friday,Low Value
+ORD-1110,254,2025-04-25,Unknown,151.98,1,Cash,False,151.98,2025,April,Friday,Medium Value
+ORD-1111,325,2025-04-25,Clothing,89.0,1,Paypal,False,89.0,2025,April,Friday,Low Value
+ORD-1112,114,2025-01-15,Electronics,465.55,1,Credit Card,False,465.55,2025,January,Wednesday,Medium Value
+ORD-1113,323,2025-01-15,Electronics,405.98,1,Credit Card,False,405.98,2025,January,Wednesday,Medium Value
+ORD-1115,221,2025-02-15,Clothing,437.02,2,Credit Card,False,874.04,2025,February,Saturday,High Value
+ORD-1116,120,2025-02-15,Home & Kitchen,403.8,5,Credit Card,False,2019.0,2025,February,Saturday,High Value
+ORD-1120,137,2025-04-25,Electronics,405.65,1,Credit Card,False,405.65,2025,April,Friday,Medium Value
+ORD-1122,185,2025-03-20,Home & Kitchen,165.82,1,Paypal,True,165.82,2025,March,Thursday,Medium Value
+ORD-1123,289,2025-02-15,Clothing,63.93,2,Credit Card,False,127.86,2025,February,Saturday,Low Value
+ORD-1125,177,2025-03-20,Electronics,219.28,1,Paypal,False,219.28,2025,March,Thursday,Medium Value
+ORD-1126,301,2025-03-20,Unknown,410.83,1,Credit Card,False,410.83,2025,March,Thursday,Medium Value
+ORD-1127,145,2025-03-20,Clothing,431.76,1,Credit Card,False,431.76,2025,March,Thursday,Medium Value
+ORD-1130,321,2025-03-20,Electronics,214.53,1,Credit Card,False,214.53,2025,March,Thursday,Medium Value
+ORD-1132,321,2025-04-25,Electronics,68.73,1,Cash,False,68.73,2025,April,Friday,Low Value
+ORD-1133,105,2025-03-20,Electronics,175.43,1,Paypal,False,175.43,2025,March,Thursday,Medium Value
+ORD-1134,192,2025-04-25,Beauty,472.03,1,Paypal,False,472.03,2025,April,Friday,Medium Value
+ORD-1135,107,2025-04-25,Electronics,168.37,1,Credit Card,True,168.37,2025,April,Friday,Medium Value
+ORD-1136,271,2025-03-20,Home & Kitchen,264.21,3,Paypal,False,792.63,2025,March,Thursday,High Value
+ORD-1137,336,2025-02-15,Clothing,354.48,2,Credit Card,False,708.96,2025,February,Saturday,High Value
+ORD-1138,334,2025-03-20,Beauty,188.18,1,Paypal,False,188.18,2025,March,Thursday,Medium Value
+ORD-1139,207,2025-03-20,Electronics,486.17,2,Credit Card,False,972.34,2025,March,Thursday,High Value
+ORD-1141,308,2025-03-20,Clothing,133.37,1,Credit Card,False,133.37,2025,March,Thursday,Low Value
+ORD-1142,339,2025-02-15,Clothing,253.65,4,Paypal,False,1014.6,2025,February,Saturday,High Value
+ORD-1144,176,2025-01-15,Electronics,149.57,2,Paypal,False,299.14,2025,January,Wednesday,Medium Value
+ORD-1145,149,2025-01-15,Electronics,28.07,2,Credit Card,False,56.14,2025,January,Wednesday,Low Value
+ORD-1146,110,2025-04-25,Electronics,308.69,1,Credit Card,False,308.69,2025,April,Friday,Medium Value
+ORD-1147,194,2025-04-25,Electronics,256.31,2,Credit Card,False,512.62,2025,April,Friday,High Value
+ORD-1148,255,2025-02-15,Clothing,35.22,3,Credit Card,False,105.66,2025,February,Saturday,Low Value
+ORD-1150,169,2025-01-15,Electronics,455.05,1,Paypal,False,455.05,2025,January,Wednesday,Medium Value
+ORD-1151,268,2025-04-25,Beauty,127.39,1,Paypal,False,127.39,2025,April,Friday,Low Value
+ORD-1152,115,2025-01-15,Clothing,81.0,1,Credit Card,False,81.0,2025,January,Wednesday,Low Value
+ORD-1153,167,2025-02-15,Electronics,249.83,3,Cash,False,749.49,2025,February,Saturday,High Value
+ORD-1154,198,2025-02-15,Beauty,275.92,1,Paypal,False,275.92,2025,February,Saturday,Medium Value
+ORD-1158,286,2025-02-15,Electronics,126.44,3,Paypal,False,379.32,2025,February,Saturday,Medium Value
+ORD-1159,189,2025-04-25,Home & Kitchen,366.83,1,Cash,False,366.83,2025,April,Friday,Medium Value
+ORD-1160,289,2025-01-15,Electronics,190.21,2,Paypal,True,380.42,2025,January,Wednesday,Medium Value
+ORD-1161,348,2025-03-20,Electronics,319.83,2,Paypal,False,639.66,2025,March,Thursday,High Value
+ORD-1163,238,2025-03-20,Home & Kitchen,272.53,1,Credit Card,False,272.53,2025,March,Thursday,Medium Value
+ORD-1164,200,2025-04-25,Clothing,54.24,2,Paypal,False,108.48,2025,April,Friday,Low Value
+ORD-1166,117,2025-03-20,Unknown,167.18,3,Credit Card,False,501.54,2025,March,Thursday,High Value
+ORD-1167,118,2025-04-25,Beauty,101.39,2,Credit Card,False,202.78,2025,April,Friday,Medium Value
+ORD-1168,314,2025-01-15,Electronics,29.98,1,Credit Card,False,29.98,2025,January,Wednesday,Low Value
+ORD-1169,154,2025-04-25,Beauty,299.54,1,Credit Card,False,299.54,2025,April,Friday,Medium Value
+ORD-1172,309,2025-02-15,Clothing,260.93,4,Credit Card,False,1043.72,2025,February,Saturday,High Value
+ORD-1173,253,2025-01-15,Home & Kitchen,120.98,2,Paypal,False,241.96,2025,January,Wednesday,Medium Value
+ORD-1174,233,2025-03-20,Home & Kitchen,326.13,1,Cash,False,326.13,2025,March,Thursday,Medium Value
+ORD-1176,207,2025-02-15,Clothing,249.15499999999997,4,Credit Card,False,996.62,2025,February,Saturday,High Value
+ORD-1177,214,2025-04-25,Electronics,199.5,3,Credit Card,False,598.5,2025,April,Friday,High Value
+ORD-1178,128,2025-02-15,Unknown,469.0,5,Cash,False,2345.0,2025,February,Saturday,High Value
+ORD-1183,206,2025-02-15,Unknown,439.9,1,Credit Card,False,439.9,2025,February,Saturday,Medium Value
+ORD-1184,142,2025-04-25,Unknown,136.39,3,Cash,False,409.17,2025,April,Friday,Medium Value
+ORD-1185,344,2025-02-15,Unknown,333.39,4,Cash,False,1333.56,2025,February,Saturday,High Value
+ORD-1188,261,2025-03-20,Home & Kitchen,269.53,1,Cash,False,269.53,2025,March,Thursday,Medium Value
+ORD-1190,107,2025-03-20,Electronics,55.62,2,Paypal,False,111.24,2025,March,Thursday,Low Value
+ORD-1191,240,2025-01-15,Electronics,449.64,4,Paypal,False,1798.56,2025,January,Wednesday,High Value
+ORD-1193,107,2025-03-20,Beauty,320.22,4,Credit Card,False,1280.88,2025,March,Thursday,High Value
+ORD-1194,321,2025-02-15,Home & Kitchen,176.12,1,Credit Card,False,176.12,2025,February,Saturday,Medium Value
+ORD-1197,338,2025-04-25,Electronics,449.58,3,Credit Card,False,1348.74,2025,April,Friday,High Value
+ORD-1198,193,2025-02-15,Clothing,444.67,3,Credit Card,False,1334.01,2025,February,Saturday,High Value
+ORD-1199,164,2025-04-25,Clothing,392.14,4,Credit Card,False,1568.56,2025,April,Friday,High Value
+ORD-1200,270,2025-03-20,Home & Kitchen,324.6,2,Credit Card,False,649.2,2025,March,Thursday,High Value
+ORD-1201,138,2025-01-15,Beauty,51.23,2,Credit Card,False,102.46,2025,January,Wednesday,Low Value
+ORD-1202,180,2025-02-15,Clothing,89.2,1,Credit Card,False,89.2,2025,February,Saturday,Low Value
+ORD-1203,286,2025-02-15,Clothing,450.29,1,Credit Card,False,450.29,2025,February,Saturday,Medium Value
+ORD-1204,183,2025-02-15,Electronics,307.15,2,Credit Card,False,614.3,2025,February,Saturday,High Value
+ORD-1205,187,2025-04-25,Beauty,14.51,3,Paypal,False,43.53,2025,April,Friday,Low Value
+ORD-1206,341,2025-03-20,Electronics,59.72,1,Paypal,False,59.72,2025,March,Thursday,Low Value
+ORD-1207,185,2025-02-15,Home & Kitchen,335.12,1,Credit Card,False,335.12,2025,February,Saturday,Medium Value
+ORD-1208,192,2025-02-15,Beauty,12.48,3,Paypal,False,37.44,2025,February,Saturday,Low Value
+ORD-1210,143,2025-01-15,Clothing,278.88,1,Credit Card,False,278.88,2025,January,Wednesday,Medium Value
+ORD-1213,173,2025-01-15,Clothing,119.89,1,Credit Card,False,119.89,2025,January,Wednesday,Low Value
+ORD-1214,135,2025-03-20,Beauty,358.97,1,Credit Card,False,358.97,2025,March,Thursday,Medium Value
+ORD-1216,319,2025-03-20,Electronics,169.45,4,Credit Card,False,677.8,2025,March,Thursday,High Value
+ORD-1219,270,2025-01-15,Electronics,426.12,1,Paypal,False,426.12,2025,January,Wednesday,Medium Value
+ORD-1222,269,2025-04-25,Home & Kitchen,55.9,1,Paypal,False,55.9,2025,April,Friday,Low Value
+ORD-1224,165,2025-02-15,Clothing,139.95,2,Credit Card,False,279.9,2025,February,Saturday,Medium Value
+ORD-1227,275,2025-03-20,Electronics,202.62,1,Credit Card,False,202.62,2025,March,Thursday,Medium Value
+ORD-1228,190,2025-04-25,Home & Kitchen,447.1,2,Paypal,False,894.2,2025,April,Friday,High Value
+ORD-1230,200,2025-02-15,Electronics,399.46,3,Credit Card,False,1198.38,2025,February,Saturday,High Value
+ORD-1232,220,2025-04-25,Home & Kitchen,292.68,2,Credit Card,False,585.36,2025,April,Friday,High Value
+ORD-1234,294,2025-04-25,Unknown,105.67,4,Credit Card,False,422.68,2025,April,Friday,Medium Value
+ORD-1235,207,2025-02-15,Home & Kitchen,364.0,2,Paypal,False,728.0,2025,February,Saturday,High Value
+ORD-1237,272,2025-04-25,Clothing,21.91,1,Credit Card,False,21.91,2025,April,Friday,Low Value
+ORD-1238,109,2025-04-25,Clothing,326.28,3,Credit Card,False,978.84,2025,April,Friday,High Value
+ORD-1239,327,2025-01-15,Home & Kitchen,96.78,1,Paypal,False,96.78,2025,January,Wednesday,Low Value
+ORD-1240,108,2025-04-25,Beauty,470.82,1,Credit Card,False,470.82,2025,April,Friday,Medium Value
+ORD-1241,281,2025-01-15,Electronics,477.43,1,Paypal,False,477.43,2025,January,Wednesday,Medium Value
+ORD-1247,228,2025-03-20,Home & Kitchen,483.66,2,Paypal,False,967.32,2025,March,Thursday,High Value
+ORD-1249,188,2025-04-25,Clothing,427.97,1,Credit Card,False,427.97,2025,April,Friday,Medium Value
+ORD-1251,170,2025-02-15,Clothing,249.15499999999997,2,Credit Card,False,498.31,2025,February,Saturday,Medium Value
+ORD-1253,166,2025-01-15,Home & Kitchen,165.29,3,Paypal,False,495.87,2025,January,Wednesday,Medium Value
+ORD-1255,247,2025-03-20,Home & Kitchen,266.95,1,Credit Card,False,266.95,2025,March,Thursday,Medium Value
+ORD-1259,198,2025-02-15,Beauty,275.92,3,Paypal,False,827.76,2025,February,Saturday,High Value
+ORD-1260,212,2025-02-15,Home & Kitchen,311.35,2,Credit Card,False,622.7,2025,February,Saturday,High Value
+ORD-1261,202,2025-03-20,Electronics,495.13,2,Cash,False,990.26,2025,March,Thursday,High Value
+ORD-1262,190,2025-01-15,Clothing,78.64,3,Credit Card,False,235.92,2025,January,Wednesday,Medium Value
+ORD-1266,117,2025-03-20,Beauty,351.54,4,Credit Card,False,1406.16,2025,March,Thursday,High Value
+ORD-1267,272,2025-04-25,Home & Kitchen,354.22,1,Paypal,False,354.22,2025,April,Friday,Medium Value
+ORD-1268,215,2025-04-25,Electronics,186.15,1,Paypal,False,186.15,2025,April,Friday,Medium Value
+ORD-1269,192,2025-03-20,Clothing,153.86,2,Credit Card,False,307.72,2025,March,Thursday,Medium Value
+ORD-1271,280,2025-03-20,Electronics,406.96,2,Paypal,False,813.92,2025,March,Thursday,High Value
+ORD-1273,181,2025-02-15,Electronics,457.49,3,Cash,False,1372.47,2025,February,Saturday,High Value
+ORD-1274,167,2025-03-20,Electronics,260.56,2,Credit Card,False,521.12,2025,March,Thursday,High Value
+ORD-1276,213,2025-03-20,Clothing,401.16,5,Paypal,False,2005.8,2025,March,Thursday,High Value
+ORD-1277,100,2025-03-20,Home & Kitchen,328.48,5,Cash,False,1642.4,2025,March,Thursday,High Value
+ORD-1280,208,2025-01-15,Electronics,446.1,1,Paypal,False,446.1,2025,January,Wednesday,Medium Value
+ORD-1281,247,2025-03-20,Electronics,175.62,1,Cash,False,175.62,2025,March,Thursday,Medium Value
+ORD-1282,215,2025-04-25,Electronics,194.04,1,Paypal,False,194.04,2025,April,Friday,Medium Value
+ORD-1283,186,2025-03-20,Clothing,56.05,1,Cash,False,56.05,2025,March,Thursday,Low Value
+ORD-1284,109,2025-03-20,Clothing,293.36,1,Paypal,True,293.36,2025,March,Thursday,Medium Value
+ORD-1286,302,2025-03-20,Unknown,238.14,1,Paypal,False,238.14,2025,March,Thursday,Medium Value
+ORD-1288,204,2025-03-20,Clothing,150.41,1,Cash,False,150.41,2025,March,Thursday,Medium Value
+ORD-1290,221,2025-04-25,Home & Kitchen,24.95,1,Paypal,False,24.95,2025,April,Friday,Low Value
+ORD-1292,244,2025-03-20,Home & Kitchen,413.07,3,Paypal,False,1239.21,2025,March,Thursday,High Value
+ORD-1296,336,2025-02-15,Clothing,387.3,4,Credit Card,False,1549.2,2025,February,Saturday,High Value
+ORD-1297,268,2025-01-15,Home & Kitchen,115.75,1,Credit Card,False,115.75,2025,January,Wednesday,Low Value
+ORD-1298,320,2025-04-25,Electronics,315.22,1,Credit Card,False,315.22,2025,April,Friday,Medium Value
+ORD-1299,167,2025-03-20,Beauty,51.82,4,Paypal,False,207.28,2025,March,Thursday,Medium Value
+ORD-1300,296,2025-02-15,Clothing,35.32,1,Paypal,False,35.32,2025,February,Saturday,Low Value
+ORD-1301,238,2025-03-20,Beauty,270.36,2,Credit Card,False,540.72,2025,March,Thursday,High Value
+ORD-1302,155,2025-03-20,Electronics,274.91,2,Cash,False,549.82,2025,March,Thursday,High Value
+ORD-1306,175,2025-02-15,Beauty,262.99,1,Cash,False,262.99,2025,February,Saturday,Medium Value
+ORD-1307,125,2025-03-20,Electronics,168.25,1,Credit Card,False,168.25,2025,March,Thursday,Medium Value
+ORD-1308,214,2025-01-15,Home & Kitchen,399.64,3,Credit Card,False,1198.92,2025,January,Wednesday,High Value
+ORD-1309,246,2025-04-25,Electronics,142.71,2,Credit Card,False,285.42,2025,April,Friday,Medium Value
+ORD-1312,298,2025-03-20,Electronics,22.42,1,Paypal,False,22.42,2025,March,Thursday,Low Value
+ORD-1313,146,2025-03-20,Electronics,481.7,4,Credit Card,False,1926.8,2025,March,Thursday,High Value
+ORD-1314,346,2025-02-15,Home & Kitchen,266.95,3,Credit Card,False,800.85,2025,February,Saturday,High Value
+ORD-1315,170,2025-02-15,Clothing,351.03,2,Credit Card,False,702.06,2025,February,Saturday,High Value
+ORD-1317,139,2025-03-20,Electronics,94.91,2,Credit Card,False,189.82,2025,March,Thursday,Medium Value
+ORD-1318,232,2025-01-15,Electronics,86.65,1,Credit Card,False,86.65,2025,January,Wednesday,Low Value
+ORD-1319,248,2025-04-25,Electronics,132.62,3,Credit Card,False,397.86,2025,April,Friday,Medium Value
+ORD-1320,305,2025-03-20,Beauty,279.12,1,Cash,False,279.12,2025,March,Thursday,Medium Value
+ORD-1321,231,2025-03-20,Beauty,360.15,1,Credit Card,False,360.15,2025,March,Thursday,Medium Value
+ORD-1323,205,2025-02-15,Home & Kitchen,147.17,1,Credit Card,True,147.17,2025,February,Saturday,Low Value
+ORD-1324,183,2025-04-25,Beauty,477.88,2,Paypal,True,955.76,2025,April,Friday,High Value
+ORD-1326,341,2025-03-20,Home & Kitchen,281.63,1,Credit Card,False,281.63,2025,March,Thursday,Medium Value
+ORD-1328,208,2025-03-20,Unknown,215.6,2,Credit Card,False,431.2,2025,March,Thursday,Medium Value
+ORD-1330,235,2025-04-25,Electronics,184.43,3,Paypal,False,553.29,2025,April,Friday,High Value
+ORD-1331,140,2025-02-15,Clothing,381.34,2,Credit Card,False,762.68,2025,February,Saturday,High Value
+ORD-1332,211,2025-04-25,Clothing,17.05,2,Credit Card,False,34.1,2025,April,Friday,Low Value
+ORD-1334,211,2025-01-15,Beauty,32.54,2,Credit Card,False,65.08,2025,January,Wednesday,Low Value
+ORD-1335,202,2025-02-15,Unknown,29.96,2,Paypal,False,59.92,2025,February,Saturday,Low Value
+ORD-1336,145,2025-04-25,Unknown,429.18,3,Cash,False,1287.54,2025,April,Friday,High Value
+ORD-1338,337,2025-01-15,Home & Kitchen,242.35,2,Paypal,False,484.7,2025,January,Wednesday,Medium Value
+ORD-1340,318,2025-03-20,Clothing,250.89,4,Credit Card,False,1003.56,2025,March,Thursday,High Value
+ORD-1341,167,2025-03-20,Home & Kitchen,266.95,2,Credit Card,False,533.9,2025,March,Thursday,High Value
+ORD-1343,114,2025-02-15,Electronics,222.59,3,Paypal,False,667.77,2025,February,Saturday,High Value
+ORD-1344,326,2025-03-20,Home & Kitchen,205.27,1,Cash,False,205.27,2025,March,Thursday,Medium Value
+ORD-1346,228,2025-02-15,Unknown,321.2,4,Credit Card,False,1284.8,2025,February,Saturday,High Value
+ORD-1347,294,2025-03-20,Home & Kitchen,32.2,2,Paypal,False,64.4,2025,March,Thursday,Low Value
+ORD-1349,123,2025-04-25,Electronics,316.67,1,Credit Card,False,316.67,2025,April,Friday,Medium Value
+ORD-1351,139,2025-01-15,Unknown,429.68,1,Cash,False,429.68,2025,January,Wednesday,Medium Value
+ORD-1352,290,2025-03-20,Home & Kitchen,332.76,1,Paypal,False,332.76,2025,March,Thursday,Medium Value
+ORD-1353,288,2025-01-15,Electronics,89.84,2,Paypal,False,179.68,2025,January,Wednesday,Medium Value
+ORD-1354,263,2025-01-15,Electronics,44.58,3,Paypal,False,133.74,2025,January,Wednesday,Low Value
+ORD-1356,320,2025-02-15,Electronics,22.99,1,Paypal,False,22.99,2025,February,Saturday,Low Value
+ORD-1358,123,2025-03-20,Electronics,470.71,2,Paypal,False,941.42,2025,March,Thursday,High Value
+ORD-1359,333,2025-01-15,Clothing,291.98,3,Paypal,False,875.94,2025,January,Wednesday,High Value
+ORD-1360,103,2025-04-25,Beauty,200.2,3,Credit Card,False,600.6,2025,April,Friday,High Value
+ORD-1361,166,2025-01-15,Unknown,325.21,1,Paypal,False,325.21,2025,January,Wednesday,Medium Value
+ORD-1362,133,2025-04-25,Electronics,234.54,1,Paypal,False,234.54,2025,April,Friday,Medium Value
+ORD-1365,314,2025-02-15,Home & Kitchen,199.19,1,Credit Card,False,199.19,2025,February,Saturday,Medium Value
+ORD-1366,280,2025-01-15,Clothing,480.98,1,Paypal,True,480.98,2025,January,Wednesday,Medium Value
+ORD-1370,208,2025-02-15,Home & Kitchen,59.38,2,Credit Card,False,118.76,2025,February,Saturday,Low Value
+ORD-1371,168,2025-04-25,Home & Kitchen,18.93,1,Credit Card,False,18.93,2025,April,Friday,Low Value
+ORD-1372,194,2025-02-15,Electronics,248.84,1,Paypal,False,248.84,2025,February,Saturday,Medium Value
+ORD-1373,280,2025-01-15,Electronics,344.67,1,Credit Card,False,344.67,2025,January,Wednesday,Medium Value
+ORD-1374,161,2025-03-20,Electronics,44.88,1,Credit Card,False,44.88,2025,March,Thursday,Low Value
+ORD-1375,268,2025-03-20,Unknown,166.3,3,Credit Card,False,498.9,2025,March,Thursday,Medium Value
+ORD-1376,156,2025-04-25,Unknown,423.99,1,Credit Card,False,423.99,2025,April,Friday,Medium Value
+ORD-1378,287,2025-04-25,Electronics,409.09,1,Credit Card,False,409.09,2025,April,Friday,Medium Value
+ORD-1381,200,2025-03-20,Electronics,351.4,1,Credit Card,False,351.4,2025,March,Thursday,Medium Value
+ORD-1382,156,2025-04-25,Electronics,318.18,1,Paypal,False,318.18,2025,April,Friday,Medium Value
+ORD-1383,237,2025-02-15,Clothing,439.96,1,Credit Card,False,439.96,2025,February,Saturday,Medium Value
+ORD-1387,265,2025-02-15,Clothing,96.95,1,Credit Card,False,96.95,2025,February,Saturday,Low Value
+ORD-1389,160,2025-01-15,Clothing,405.35,1,Credit Card,False,405.35,2025,January,Wednesday,Medium Value
+ORD-1391,102,2025-02-15,Home & Kitchen,212.18,2,Cash,False,424.36,2025,February,Saturday,Medium Value
+ORD-1392,227,2025-04-25,Electronics,192.29,2,Credit Card,False,384.58,2025,April,Friday,Medium Value
+ORD-1394,185,2025-02-15,Electronics,176.99,1,Credit Card,False,176.99,2025,February,Saturday,Medium Value
+ORD-1395,146,2025-03-20,Beauty,466.07,2,Paypal,False,932.14,2025,March,Thursday,High Value
+ORD-1396,295,2025-04-25,Beauty,430.62,1,Credit Card,False,430.62,2025,April,Friday,Medium Value
+ORD-1397,319,2025-03-20,Electronics,220.21,5,Credit Card,False,1101.05,2025,March,Thursday,High Value
+ORD-1399,137,2025-04-25,Electronics,379.73,2,Cash,False,759.46,2025,April,Friday,High Value
+ORD-1401,263,2025-02-15,Unknown,452.25,1,Paypal,False,452.25,2025,February,Saturday,Medium Value
+ORD-1403,268,2025-01-15,Electronics,414.96,3,Paypal,False,1244.88,2025,January,Wednesday,High Value
+ORD-1404,296,2025-04-25,Clothing,166.82,4,Paypal,False,667.28,2025,April,Friday,High Value
+ORD-1405,240,2025-04-25,Clothing,448.81,1,Credit Card,False,448.81,2025,April,Friday,Medium Value
+ORD-1408,149,2025-03-20,Home & Kitchen,453.64,4,Credit Card,False,1814.56,2025,March,Thursday,High Value
+ORD-1410,289,2025-03-20,Clothing,166.46,3,Paypal,False,499.38,2025,March,Thursday,Medium Value
+ORD-1411,200,2025-03-20,Home & Kitchen,475.53,1,Credit Card,False,475.53,2025,March,Thursday,Medium Value
+ORD-1413,211,2025-01-15,Clothing,290.98,2,Credit Card,False,581.96,2025,January,Wednesday,High Value
+ORD-1414,254,2025-03-20,Electronics,319.6,1,Credit Card,False,319.6,2025,March,Thursday,Medium Value
+ORD-1415,278,2025-03-20,Clothing,229.74,3,Cash,False,689.22,2025,March,Thursday,High Value
+ORD-1416,305,2025-04-25,Home & Kitchen,153.67,1,Credit Card,False,153.67,2025,April,Friday,Medium Value
+ORD-1418,225,2025-02-15,Home & Kitchen,339.53,2,Paypal,False,679.06,2025,February,Saturday,High Value
+ORD-1419,339,2025-01-15,Home & Kitchen,378.66,3,Credit Card,False,1135.98,2025,January,Wednesday,High Value
+ORD-1420,222,2025-01-15,Home & Kitchen,397.87,1,Paypal,False,397.87,2025,January,Wednesday,Medium Value
+ORD-1424,138,2025-04-25,Electronics,38.2,4,Credit Card,False,152.8,2025,April,Friday,Medium Value
+ORD-1425,115,2025-04-25,Clothing,279.27,1,Credit Card,False,279.27,2025,April,Friday,Medium Value
+ORD-1427,121,2025-04-25,Clothing,444.98,2,Credit Card,False,889.96,2025,April,Friday,High Value
+ORD-1428,312,2025-01-15,Unknown,181.95,1,Paypal,False,181.95,2025,January,Wednesday,Medium Value
+ORD-1429,153,2025-01-15,Electronics,67.36,1,Cash,False,67.36,2025,January,Wednesday,Low Value
+ORD-1430,248,2025-02-15,Clothing,80.07,5,Cash,False,400.35,2025,February,Saturday,Medium Value
+ORD-1433,115,2025-03-20,Unknown,59.55,2,Credit Card,False,119.1,2025,March,Thursday,Low Value
+ORD-1435,346,2025-03-20,Clothing,249.15499999999997,3,Credit Card,False,747.46,2025,March,Thursday,High Value
+ORD-1436,130,2025-02-15,Home & Kitchen,45.65,1,Credit Card,False,45.65,2025,February,Saturday,Low Value
+ORD-1437,269,2025-02-15,Electronics,412.71,1,Paypal,False,412.71,2025,February,Saturday,Medium Value
+ORD-1438,301,2025-04-25,Clothing,356.06,4,Credit Card,False,1424.24,2025,April,Friday,High Value
+ORD-1439,131,2025-02-15,Electronics,49.86,4,Paypal,False,199.44,2025,February,Saturday,Medium Value
+ORD-1440,286,2025-02-15,Clothing,51.57,2,Paypal,False,103.14,2025,February,Saturday,Low Value
+ORD-1441,261,2025-03-20,Home & Kitchen,493.45,1,Credit Card,False,493.45,2025,March,Thursday,Medium Value
+ORD-1442,108,2025-04-25,Clothing,193.39,1,Paypal,False,193.39,2025,April,Friday,Medium Value
+ORD-1443,308,2025-02-15,Home & Kitchen,191.61,1,Credit Card,False,191.61,2025,February,Saturday,Medium Value
+ORD-1445,323,2025-02-15,Electronics,474.15,2,Credit Card,False,948.3,2025,February,Saturday,High Value
+ORD-1446,109,2025-04-25,Home & Kitchen,493.14,5,Credit Card,False,2465.7,2025,April,Friday,High Value
+ORD-1448,348,2025-04-25,Home & Kitchen,194.37,1,Paypal,False,194.37,2025,April,Friday,Medium Value
+ORD-1449,116,2025-03-20,Clothing,50.92,2,Credit Card,False,101.84,2025,March,Thursday,Low Value
+ORD-1452,279,2025-01-15,Electronics,217.87,3,Paypal,False,653.61,2025,January,Wednesday,High Value
+ORD-1453,210,2025-04-25,Clothing,454.11,4,Credit Card,False,1816.44,2025,April,Friday,High Value
+ORD-1454,252,2025-03-20,Electronics,64.49,4,Cash,False,257.96,2025,March,Thursday,Medium Value
+ORD-1458,201,2025-04-25,Electronics,37.59,1,Cash,False,37.59,2025,April,Friday,Low Value
+ORD-1459,340,2025-02-15,Home & Kitchen,68.22,1,Credit Card,False,68.22,2025,February,Saturday,Low Value
+ORD-1460,164,2025-04-25,Unknown,67.59,1,Cash,False,67.59,2025,April,Friday,Low Value
+ORD-1461,290,2025-01-15,Home & Kitchen,328.11,3,Credit Card,False,984.33,2025,January,Wednesday,High Value
+ORD-1462,316,2025-04-25,Unknown,375.56,1,Credit Card,False,375.56,2025,April,Friday,Medium Value
+ORD-1465,180,2025-04-25,Home & Kitchen,193.69,1,Paypal,False,193.69,2025,April,Friday,Medium Value
+ORD-1467,226,2025-02-15,Home & Kitchen,435.61,1,Credit Card,False,435.61,2025,February,Saturday,Medium Value
+ORD-1469,293,2025-04-25,Unknown,193.70499999999998,1,Paypal,False,193.7,2025,April,Friday,Medium Value
+ORD-1470,203,2025-02-15,Home & Kitchen,15.96,1,Credit Card,False,15.96,2025,February,Saturday,Low Value
+ORD-1473,266,2025-02-15,Clothing,446.66,2,Paypal,False,893.32,2025,February,Saturday,High Value
+ORD-1474,222,2025-03-20,Clothing,268.57,3,Cash,False,805.71,2025,March,Thursday,High Value
+ORD-1475,297,2025-04-25,Home & Kitchen,496.55,5,Paypal,False,2482.75,2025,April,Friday,High Value
+ORD-1480,266,2025-02-15,Home & Kitchen,318.41,3,Credit Card,False,955.23,2025,February,Saturday,High Value
+ORD-1482,156,2025-03-20,Electronics,232.73,1,Credit Card,False,232.73,2025,March,Thursday,Medium Value
+ORD-1483,180,2025-04-25,Electronics,317.5,1,Cash,False,317.5,2025,April,Friday,Medium Value
+ORD-1484,261,2025-04-25,Beauty,296.31,1,Paypal,False,296.31,2025,April,Friday,Medium Value
+ORD-1486,320,2025-01-15,Home & Kitchen,32.27,1,Credit Card,False,32.27,2025,January,Wednesday,Low Value
+ORD-1487,172,2025-01-15,Clothing,147.67,1,Paypal,False,147.67,2025,January,Wednesday,Low Value
+ORD-1488,240,2025-02-15,Clothing,475.7,1,Paypal,False,475.7,2025,February,Saturday,Medium Value
+ORD-1489,169,2025-01-15,Electronics,446.23,2,Credit Card,False,892.46,2025,January,Wednesday,High Value
+ORD-1490,105,2025-02-15,Clothing,233.27,4,Paypal,False,933.08,2025,February,Saturday,High Value
+ORD-1492,151,2025-02-15,Beauty,145.92,1,Paypal,False,145.92,2025,February,Saturday,Low Value
+ORD-1493,344,2025-01-15,Home & Kitchen,266.95,2,Credit Card,False,533.9,2025,January,Wednesday,High Value
+ORD-1496,162,2025-01-15,Clothing,295.99,1,Credit Card,False,295.99,2025,January,Wednesday,Medium Value
+ORD-1497,148,2025-02-15,Unknown,48.09,3,Paypal,False,144.27,2025,February,Saturday,Low Value
+ORD-1498,175,2025-03-20,Home & Kitchen,487.45,2,Credit Card,False,974.9,2025,March,Thursday,High Value
+ORD-1499,211,2025-04-25,Home & Kitchen,493.24,4,Paypal,False,1972.96,2025,April,Friday,High Value
+ORD-1500,274,2025-01-15,Home & Kitchen,352.1,3,Paypal,False,1056.3,2025,January,Wednesday,High Value
+ORD-1501,208,2025-02-15,Electronics,272.69,4,Paypal,False,1090.76,2025,February,Saturday,High Value
+ORD-1503,291,2025-01-15,Home & Kitchen,408.76,2,Credit Card,False,817.52,2025,January,Wednesday,High Value
+ORD-1504,164,2025-01-15,Beauty,345.52,2,Paypal,False,691.04,2025,January,Wednesday,High Value
+ORD-1505,180,2025-04-25,Electronics,89.68,2,Paypal,False,179.36,2025,April,Friday,Medium Value
+ORD-1506,294,2025-02-15,Clothing,456.35,2,Credit Card,False,912.7,2025,February,Saturday,High Value
+ORD-1507,317,2025-03-20,Electronics,413.04,2,Paypal,False,826.08,2025,March,Thursday,High Value
+ORD-1509,199,2025-02-15,Beauty,365.6,1,Credit Card,False,365.6,2025,February,Saturday,Medium Value
+ORD-1511,195,2025-01-15,Unknown,214.94,1,Paypal,False,214.94,2025,January,Wednesday,Medium Value
+ORD-1512,227,2025-04-25,Electronics,467.04,1,Cash,False,467.04,2025,April,Friday,Medium Value
+ORD-1513,295,2025-04-25,Unknown,193.70499999999998,1,Paypal,False,193.7,2025,April,Friday,Medium Value
+ORD-1515,212,2025-03-20,Unknown,22.92,1,Credit Card,False,22.92,2025,March,Thursday,Low Value
+ORD-1516,182,2025-04-25,Clothing,194.47,4,Credit Card,False,777.88,2025,April,Friday,High Value
+ORD-1517,142,2025-01-15,Unknown,407.17,1,Paypal,False,407.17,2025,January,Wednesday,Medium Value
+ORD-1518,215,2025-03-20,Home & Kitchen,493.77,1,Cash,False,493.77,2025,March,Thursday,Medium Value
+ORD-1519,262,2025-02-15,Home & Kitchen,83.7,3,Paypal,False,251.1,2025,February,Saturday,Medium Value
+ORD-1520,331,2025-04-25,Clothing,301.12,2,Credit Card,False,602.24,2025,April,Friday,High Value
+ORD-1521,177,2025-03-20,Unknown,196.64,1,Paypal,False,196.64,2025,March,Thursday,Medium Value
+ORD-1522,157,2025-01-15,Electronics,485.26,4,Paypal,False,1941.04,2025,January,Wednesday,High Value
+ORD-1526,288,2025-01-15,Beauty,213.26,2,Paypal,False,426.52,2025,January,Wednesday,Medium Value
+ORD-1527,346,2025-01-15,Unknown,143.97,2,Credit Card,False,287.94,2025,January,Wednesday,Medium Value
+ORD-1530,158,2025-03-20,Electronics,408.32,1,Cash,False,408.32,2025,March,Thursday,Medium Value
+ORD-1532,182,2025-01-15,Unknown,498.35,1,Paypal,False,498.35,2025,January,Wednesday,Medium Value
+ORD-1533,233,2025-04-25,Electronics,282.16,3,Paypal,False,846.48,2025,April,Friday,High Value
+ORD-1534,220,2025-02-15,Electronics,386.8,2,Paypal,False,773.6,2025,February,Saturday,High Value
+ORD-1537,267,2025-04-25,Beauty,131.2,1,Paypal,False,131.2,2025,April,Friday,Low Value
+ORD-1538,182,2025-04-25,Home & Kitchen,230.77,2,Paypal,False,461.54,2025,April,Friday,Medium Value
+ORD-1539,344,2025-01-15,Clothing,73.29,3,Credit Card,False,219.87,2025,January,Wednesday,Medium Value
+ORD-1541,296,2025-03-20,Clothing,307.03,1,Credit Card,False,307.03,2025,March,Thursday,Medium Value
+ORD-1544,233,2025-04-25,Electronics,248.84,2,Paypal,True,497.68,2025,April,Friday,Medium Value
+ORD-1547,339,2025-03-20,Electronics,339.07,1,Paypal,False,339.07,2025,March,Thursday,Medium Value
+ORD-1548,163,2025-04-25,Electronics,264.95,5,Credit Card,False,1324.75,2025,April,Friday,High Value
+ORD-1549,289,2025-03-20,Unknown,388.44,2,Paypal,False,776.88,2025,March,Thursday,High Value
+ORD-1552,303,2025-02-15,Electronics,280.43,1,Credit Card,False,280.43,2025,February,Saturday,Medium Value
+ORD-1557,188,2025-01-15,Unknown,24.1,2,Paypal,False,48.2,2025,January,Wednesday,Low Value
+ORD-1560,295,2025-03-20,Home & Kitchen,355.0,1,Cash,False,355.0,2025,March,Thursday,Medium Value
+ORD-1561,271,2025-02-15,Home & Kitchen,114.35,3,Credit Card,False,343.05,2025,February,Saturday,Medium Value
+ORD-1562,250,2025-03-20,Home & Kitchen,76.82,2,Credit Card,False,153.64,2025,March,Thursday,Medium Value
+ORD-1563,101,2025-03-20,Beauty,17.13,1,Paypal,False,17.13,2025,March,Thursday,Low Value
+ORD-1564,219,2025-04-25,Home & Kitchen,181.79,1,Paypal,False,181.79,2025,April,Friday,Medium Value
+ORD-1565,121,2025-01-15,Electronics,299.06,2,Credit Card,False,598.12,2025,January,Wednesday,High Value
+ORD-1566,214,2025-03-20,Electronics,202.2,2,Credit Card,False,404.4,2025,March,Thursday,Medium Value
+ORD-1570,106,2025-04-25,Clothing,261.85,1,Cash,False,261.85,2025,April,Friday,Medium Value
+ORD-1571,305,2025-01-15,Electronics,393.99,1,Credit Card,False,393.99,2025,January,Wednesday,Medium Value
+ORD-1572,283,2025-01-15,Clothing,204.31,2,Credit Card,False,408.62,2025,January,Wednesday,Medium Value
+ORD-1575,213,2025-02-15,Electronics,475.27,2,Cash,False,950.54,2025,February,Saturday,High Value
+ORD-1576,115,2025-04-25,Beauty,82.07,2,Credit Card,False,164.14,2025,April,Friday,Medium Value
+ORD-1578,182,2025-04-25,Home & Kitchen,251.14,2,Credit Card,False,502.28,2025,April,Friday,High Value
+ORD-1581,343,2025-02-15,Electronics,490.22,2,Paypal,False,980.44,2025,February,Saturday,High Value
+ORD-1582,307,2025-02-15,Beauty,251.38,2,Credit Card,False,502.76,2025,February,Saturday,High Value
+ORD-1583,171,2025-01-15,Home & Kitchen,171.09,2,Paypal,False,342.18,2025,January,Wednesday,Medium Value
+ORD-1584,223,2025-04-25,Home & Kitchen,320.37,4,Credit Card,False,1281.48,2025,April,Friday,High Value
+ORD-1585,324,2025-04-25,Home & Kitchen,127.67,1,Paypal,False,127.67,2025,April,Friday,Low Value
+ORD-1587,111,2025-01-15,Beauty,73.15,4,Paypal,False,292.6,2025,January,Wednesday,Medium Value
+ORD-1589,152,2025-04-25,Unknown,84.43,2,Cash,False,168.86,2025,April,Friday,Medium Value
+ORD-1590,174,2025-01-15,Unknown,78.03,2,Credit Card,False,156.06,2025,January,Wednesday,Medium Value
+ORD-1591,232,2025-01-15,Electronics,324.03,1,Paypal,False,324.03,2025,January,Wednesday,Medium Value
+ORD-1593,239,2025-01-15,Home & Kitchen,179.38,1,Credit Card,False,179.38,2025,January,Wednesday,Medium Value
+ORD-1594,244,2025-02-15,Electronics,449.43,1,Cash,False,449.43,2025,February,Saturday,Medium Value
+ORD-1595,233,2025-02-15,Home & Kitchen,242.24,4,Cash,False,968.96,2025,February,Saturday,High Value
+ORD-1596,196,2025-03-20,Home & Kitchen,337.1,1,Credit Card,False,337.1,2025,March,Thursday,Medium Value
+ORD-1599,255,2025-03-20,Electronics,30.03,4,Credit Card,False,120.12,2025,March,Thursday,Low Value
+ORD-1600,177,2025-02-15,Clothing,92.78,2,Credit Card,False,185.56,2025,February,Saturday,Medium Value
+ORD-1601,168,2025-03-20,Unknown,146.51,1,Paypal,False,146.51,2025,March,Thursday,Low Value
+ORD-1604,158,2025-01-15,Electronics,69.11,2,Paypal,False,138.22,2025,January,Wednesday,Low Value
+ORD-1605,132,2025-04-25,Beauty,235.78,1,Credit Card,True,235.78,2025,April,Friday,Medium Value
+ORD-1606,161,2025-01-15,Electronics,111.1,1,Paypal,False,111.1,2025,January,Wednesday,Low Value
+ORD-1608,211,2025-02-15,Electronics,256.67,3,Paypal,False,770.01,2025,February,Saturday,High Value
+ORD-1610,118,2025-02-15,Electronics,29.26,3,Paypal,False,87.78,2025,February,Saturday,Low Value
+ORD-1611,313,2025-01-15,Clothing,249.15499999999997,1,Credit Card,False,249.15,2025,January,Wednesday,Medium Value
+ORD-1614,293,2025-02-15,Clothing,438.05,3,Credit Card,False,1314.15,2025,February,Saturday,High Value
+ORD-1618,295,2025-02-15,Electronics,405.04,1,Cash,False,405.04,2025,February,Saturday,Medium Value
+ORD-1620,240,2025-03-20,Clothing,100.42,4,Credit Card,False,401.68,2025,March,Thursday,Medium Value
+ORD-1624,178,2025-01-15,Electronics,312.94,3,Credit Card,False,938.82,2025,January,Wednesday,High Value
+ORD-1625,314,2025-03-20,Unknown,190.77,4,Credit Card,False,763.08,2025,March,Thursday,High Value
+ORD-1626,113,2025-04-25,Electronics,236.64,3,Credit Card,False,709.92,2025,April,Friday,High Value
+ORD-1627,314,2025-01-15,Unknown,376.26,1,Paypal,False,376.26,2025,January,Wednesday,Medium Value
+ORD-1628,246,2025-04-25,Electronics,27.97,2,Credit Card,False,55.94,2025,April,Friday,Low Value
+ORD-1629,227,2025-02-15,Unknown,133.69,2,Cash,False,267.38,2025,February,Saturday,Medium Value
+ORD-1630,153,2025-04-25,Home & Kitchen,359.54,5,Credit Card,False,1797.7,2025,April,Friday,High Value
+ORD-1632,347,2025-04-25,Home & Kitchen,260.72,1,Credit Card,False,260.72,2025,April,Friday,Medium Value
+ORD-1634,128,2025-01-15,Electronics,62.51,2,Credit Card,False,125.02,2025,January,Wednesday,Low Value
+ORD-1635,123,2025-01-15,Beauty,229.23,2,Cash,False,458.46,2025,January,Wednesday,Medium Value
+ORD-1636,181,2025-04-25,Electronics,270.98,2,Cash,False,541.96,2025,April,Friday,High Value
+ORD-1637,162,2025-01-15,Home & Kitchen,128.81,5,Credit Card,False,644.05,2025,January,Wednesday,High Value
+ORD-1639,204,2025-01-15,Electronics,194.87,2,Paypal,False,389.74,2025,January,Wednesday,Medium Value
+ORD-1640,156,2025-04-25,Electronics,19.83,1,Credit Card,False,19.83,2025,April,Friday,Low Value
+ORD-1641,235,2025-03-20,Beauty,167.82,1,Credit Card,False,167.82,2025,March,Thursday,Medium Value
+ORD-1642,317,2025-03-20,Electronics,113.61,1,Paypal,False,113.61,2025,March,Thursday,Low Value
+ORD-1643,161,2025-02-15,Electronics,170.47,1,Cash,False,170.47,2025,February,Saturday,Medium Value
+ORD-1644,256,2025-01-15,Electronics,68.68,2,Paypal,False,137.36,2025,January,Wednesday,Low Value
+ORD-1645,301,2025-04-25,Clothing,446.36,3,Credit Card,False,1339.08,2025,April,Friday,High Value
+ORD-1646,116,2025-01-15,Beauty,300.86,2,Paypal,False,601.72,2025,January,Wednesday,High Value
+ORD-1649,157,2025-01-15,Clothing,254.24,4,Cash,False,1016.96,2025,January,Wednesday,High Value
+ORD-1650,168,2025-01-15,Unknown,52.59,3,Credit Card,False,157.77,2025,January,Wednesday,Medium Value
+ORD-1651,255,2025-03-20,Electronics,273.18,2,Credit Card,False,546.36,2025,March,Thursday,High Value
+ORD-1653,268,2025-04-25,Unknown,375.27,1,Credit Card,False,375.27,2025,April,Friday,Medium Value
+ORD-1654,296,2025-01-15,Electronics,221.51,1,Credit Card,False,221.51,2025,January,Wednesday,Medium Value
+ORD-1655,181,2025-03-20,Electronics,72.51,5,Credit Card,False,362.55,2025,March,Thursday,Medium Value
+ORD-1656,317,2025-02-15,Home & Kitchen,149.05,4,Paypal,False,596.2,2025,February,Saturday,High Value
+ORD-1658,268,2025-03-20,Unknown,326.5,2,Paypal,False,653.0,2025,March,Thursday,High Value
+ORD-1659,276,2025-03-20,Home & Kitchen,289.68,4,Paypal,False,1158.72,2025,March,Thursday,High Value
+ORD-1660,318,2025-03-20,Electronics,184.49,1,Paypal,False,184.49,2025,March,Thursday,Medium Value
+ORD-1661,276,2025-01-15,Unknown,493.39,1,Paypal,False,493.39,2025,January,Wednesday,Medium Value
+ORD-1662,303,2025-01-15,Electronics,306.83,4,Credit Card,False,1227.32,2025,January,Wednesday,High Value
+ORD-1663,170,2025-02-15,Electronics,248.84,2,Credit Card,False,497.68,2025,February,Saturday,Medium Value
+ORD-1669,307,2025-02-15,Electronics,149.7,1,Credit Card,False,149.7,2025,February,Saturday,Low Value
+ORD-1673,173,2025-03-20,Home & Kitchen,267.01,1,Cash,False,267.01,2025,March,Thursday,Medium Value
+ORD-1675,121,2025-01-15,Home & Kitchen,491.37,1,Paypal,False,491.37,2025,January,Wednesday,Medium Value
+ORD-1676,253,2025-01-15,Unknown,64.9,1,Credit Card,False,64.9,2025,January,Wednesday,Low Value
+ORD-1677,270,2025-03-20,Clothing,249.15499999999997,1,Credit Card,False,249.15,2025,March,Thursday,Medium Value
+ORD-1678,282,2025-03-20,Electronics,485.04,1,Credit Card,False,485.04,2025,March,Thursday,Medium Value
+ORD-1679,138,2025-03-20,Beauty,434.1,2,Paypal,False,868.2,2025,March,Thursday,High Value
+ORD-1680,318,2025-01-15,Clothing,410.37,2,Paypal,False,820.74,2025,January,Wednesday,High Value
+ORD-1682,338,2025-03-20,Clothing,93.73,2,Paypal,False,187.46,2025,March,Thursday,Medium Value
+ORD-1683,329,2025-02-15,Beauty,337.64,1,Cash,False,337.64,2025,February,Saturday,Medium Value
+ORD-1684,119,2025-03-20,Unknown,465.39,3,Paypal,False,1396.17,2025,March,Thursday,High Value
+ORD-1685,318,2025-04-25,Unknown,282.81,1,Paypal,True,282.81,2025,April,Friday,Medium Value
+ORD-1686,140,2025-03-20,Clothing,249.15499999999997,1,Credit Card,False,249.15,2025,March,Thursday,Medium Value
+ORD-1687,281,2025-01-15,Electronics,147.19,2,Paypal,False,294.38,2025,January,Wednesday,Medium Value
+ORD-1689,207,2025-03-20,Unknown,101.65,1,Paypal,False,101.65,2025,March,Thursday,Low Value
+ORD-1691,183,2025-04-25,Clothing,218.46,3,Credit Card,False,655.38,2025,April,Friday,High Value
+ORD-1692,326,2025-02-15,Home & Kitchen,258.73,2,Credit Card,False,517.46,2025,February,Saturday,High Value
+ORD-1695,257,2025-03-20,Electronics,309.2,2,Credit Card,False,618.4,2025,March,Thursday,High Value
+ORD-1696,152,2025-04-25,Electronics,151.43,4,Credit Card,False,605.72,2025,April,Friday,High Value
+ORD-1697,133,2025-04-25,Clothing,294.81,2,Paypal,False,589.62,2025,April,Friday,High Value
+ORD-1699,166,2025-02-15,Beauty,245.76,1,Credit Card,False,245.76,2025,February,Saturday,Medium Value
+ORD-1700,233,2025-01-15,Electronics,270.97,1,Credit Card,False,270.97,2025,January,Wednesday,Medium Value
+ORD-1701,306,2025-03-20,Unknown,35.39,2,Credit Card,False,70.78,2025,March,Thursday,Low Value
+ORD-1702,126,2025-04-25,Clothing,174.94,1,Credit Card,False,174.94,2025,April,Friday,Medium Value
+ORD-1703,109,2025-02-15,Electronics,75.86,2,Cash,False,151.72,2025,February,Saturday,Medium Value
+ORD-1705,324,2025-04-25,Clothing,495.08,1,Cash,False,495.08,2025,April,Friday,Medium Value
+ORD-1706,195,2025-02-15,Beauty,167.95,1,Paypal,False,167.95,2025,February,Saturday,Medium Value
+ORD-1707,147,2025-01-15,Clothing,406.84,1,Credit Card,False,406.84,2025,January,Wednesday,Medium Value
+ORD-1708,169,2025-01-15,Beauty,134.77,1,Paypal,True,134.77,2025,January,Wednesday,Low Value
+ORD-1709,332,2025-04-25,Unknown,343.94,2,Credit Card,False,687.88,2025,April,Friday,High Value
+ORD-1710,286,2025-04-25,Clothing,382.51,1,Credit Card,False,382.51,2025,April,Friday,Medium Value
+ORD-1712,158,2025-03-20,Electronics,241.07,1,Credit Card,False,241.07,2025,March,Thursday,Medium Value
+ORD-1713,101,2025-02-15,Home & Kitchen,211.8,2,Paypal,False,423.6,2025,February,Saturday,Medium Value
+ORD-1714,256,2025-04-25,Beauty,180.95,1,Credit Card,False,180.95,2025,April,Friday,Medium Value
+ORD-1715,295,2025-03-20,Home & Kitchen,465.47,4,Credit Card,False,1861.88,2025,March,Thursday,High Value
+ORD-1717,182,2025-03-20,Beauty,482.86,1,Paypal,False,482.86,2025,March,Thursday,Medium Value
+ORD-1718,253,2025-04-25,Home & Kitchen,70.91,2,Credit Card,False,141.82,2025,April,Friday,Low Value
+ORD-1719,316,2025-01-15,Clothing,368.13,2,Credit Card,False,736.26,2025,January,Wednesday,High Value
+ORD-1720,109,2025-02-15,Home & Kitchen,469.79,2,Credit Card,False,939.58,2025,February,Saturday,High Value
+ORD-1721,152,2025-02-15,Electronics,98.8,2,Paypal,False,197.6,2025,February,Saturday,Medium Value
+ORD-1722,178,2025-01-15,Clothing,42.58,1,Paypal,False,42.58,2025,January,Wednesday,Low Value
+ORD-1723,158,2025-04-25,Home & Kitchen,373.15,2,Credit Card,False,746.3,2025,April,Friday,High Value
+ORD-1724,249,2025-02-15,Unknown,291.49,1,Cash,False,291.49,2025,February,Saturday,Medium Value
+ORD-1725,278,2025-04-25,Electronics,422.5,1,Cash,False,422.5,2025,April,Friday,Medium Value
+ORD-1727,248,2025-04-25,Home & Kitchen,399.68,3,Credit Card,False,1199.04,2025,April,Friday,High Value
+ORD-1728,222,2025-03-20,Electronics,108.8,2,Credit Card,False,217.6,2025,March,Thursday,Medium Value
+ORD-1729,347,2025-01-15,Electronics,90.19,2,Paypal,False,180.38,2025,January,Wednesday,Medium Value
+ORD-1730,121,2025-04-25,Unknown,90.49,2,Credit Card,False,180.98,2025,April,Friday,Medium Value
+ORD-1733,257,2025-01-15,Home & Kitchen,266.3,4,Paypal,False,1065.2,2025,January,Wednesday,High Value
+ORD-1734,124,2025-02-15,Electronics,185.83,1,Cash,False,185.83,2025,February,Saturday,Medium Value
+ORD-1735,336,2025-03-20,Electronics,439.83,4,Credit Card,False,1759.32,2025,March,Thursday,High Value
+ORD-1736,127,2025-02-15,Electronics,202.3,3,Paypal,False,606.9,2025,February,Saturday,High Value
+ORD-1739,144,2025-02-15,Clothing,194.7,3,Credit Card,False,584.1,2025,February,Saturday,High Value
+ORD-1740,167,2025-01-15,Electronics,236.71,1,Credit Card,False,236.71,2025,January,Wednesday,Medium Value
+ORD-1741,106,2025-02-15,Home & Kitchen,157.68,4,Credit Card,False,630.72,2025,February,Saturday,High Value
+ORD-1742,148,2025-04-25,Electronics,376.33,2,Credit Card,False,752.66,2025,April,Friday,High Value
+ORD-1743,236,2025-02-15,Beauty,256.33,1,Credit Card,False,256.33,2025,February,Saturday,Medium Value
+ORD-1744,263,2025-03-20,Unknown,123.78,2,Cash,False,247.56,2025,March,Thursday,Medium Value
+ORD-1745,182,2025-03-20,Clothing,450.79,2,Paypal,False,901.58,2025,March,Thursday,High Value
+ORD-1747,237,2025-03-20,Home & Kitchen,276.34,4,Credit Card,False,1105.36,2025,March,Thursday,High Value
+ORD-1748,263,2025-02-15,Electronics,454.17,1,Paypal,False,454.17,2025,February,Saturday,Medium Value
+ORD-1749,172,2025-03-20,Home & Kitchen,315.88,3,Paypal,False,947.64,2025,March,Thursday,High Value
+ORD-1750,336,2025-01-15,Electronics,67.28,3,Credit Card,False,201.84,2025,January,Wednesday,Medium Value
+ORD-1751,145,2025-03-20,Electronics,248.84,1,Credit Card,False,248.84,2025,March,Thursday,Medium Value
+ORD-1752,205,2025-04-25,Home & Kitchen,317.58,1,Credit Card,False,317.58,2025,April,Friday,Medium Value
+ORD-1753,259,2025-01-15,Clothing,174.1,3,Paypal,False,522.3,2025,January,Wednesday,High Value
+ORD-1755,105,2025-04-25,Electronics,399.07,3,Paypal,False,1197.21,2025,April,Friday,High Value
+ORD-1756,275,2025-02-15,Electronics,313.84,1,Credit Card,False,313.84,2025,February,Saturday,Medium Value
+ORD-1757,265,2025-02-15,Unknown,271.4,4,Credit Card,False,1085.6,2025,February,Saturday,High Value
+ORD-1758,244,2025-02-15,Home & Kitchen,448.01,3,Credit Card,False,1344.03,2025,February,Saturday,High Value
+ORD-1759,173,2025-04-25,Beauty,396.41,5,Paypal,False,1982.05,2025,April,Friday,High Value
+ORD-1760,213,2025-04-25,Electronics,84.32,1,Cash,False,84.32,2025,April,Friday,Low Value
+ORD-1761,126,2025-04-25,Beauty,162.74,2,Credit Card,False,325.48,2025,April,Friday,Medium Value
+ORD-1762,153,2025-01-15,Electronics,131.76,2,Credit Card,False,263.52,2025,January,Wednesday,Medium Value
+ORD-1764,262,2025-01-15,Electronics,26.43,2,Cash,False,52.86,2025,January,Wednesday,Low Value
+ORD-1765,343,2025-02-15,Electronics,289.25,1,Credit Card,False,289.25,2025,February,Saturday,Medium Value
+ORD-1767,226,2025-03-20,Electronics,439.62,2,Cash,False,879.24,2025,March,Thursday,High Value
+ORD-1768,252,2025-02-15,Clothing,177.62,1,Credit Card,False,177.62,2025,February,Saturday,Medium Value
+ORD-1770,210,2025-01-15,Home & Kitchen,64.21,2,Credit Card,False,128.42,2025,January,Wednesday,Low Value
+ORD-1771,114,2025-04-25,Beauty,424.76,1,Paypal,False,424.76,2025,April,Friday,Medium Value
+ORD-1772,231,2025-01-15,Electronics,72.47,2,Credit Card,True,144.94,2025,January,Wednesday,Low Value
+ORD-1773,192,2025-04-25,Home & Kitchen,204.67,1,Paypal,True,204.67,2025,April,Friday,Medium Value
+ORD-1778,246,2025-01-15,Beauty,362.82,1,Credit Card,False,362.82,2025,January,Wednesday,Medium Value
+ORD-1779,347,2025-04-25,Electronics,324.16,2,Paypal,False,648.32,2025,April,Friday,High Value
+ORD-1782,142,2025-02-15,Home & Kitchen,133.38,2,Paypal,False,266.76,2025,February,Saturday,Medium Value
+ORD-1783,220,2025-02-15,Electronics,179.39,2,Paypal,False,358.78,2025,February,Saturday,Medium Value
+ORD-1785,269,2025-04-25,Home & Kitchen,455.14,1,Credit Card,False,455.14,2025,April,Friday,Medium Value
+ORD-1787,311,2025-01-15,Home & Kitchen,206.42,5,Paypal,False,1032.1,2025,January,Wednesday,High Value
+ORD-1789,267,2025-01-15,Electronics,474.17,2,Cash,False,948.34,2025,January,Wednesday,High Value
+ORD-1790,138,2025-02-15,Clothing,85.14,2,Cash,False,170.28,2025,February,Saturday,Medium Value
+ORD-1793,250,2025-01-15,Unknown,309.61,2,Credit Card,False,619.22,2025,January,Wednesday,High Value
+ORD-1794,210,2025-03-20,Electronics,18.87,2,Cash,False,37.74,2025,March,Thursday,Low Value
+ORD-1795,323,2025-04-25,Beauty,437.34,1,Paypal,False,437.34,2025,April,Friday,Medium Value
+ORD-1796,279,2025-04-25,Beauty,466.74,1,Credit Card,False,466.74,2025,April,Friday,Medium Value
+ORD-1797,146,2025-03-20,Home & Kitchen,286.92,2,Credit Card,False,573.84,2025,March,Thursday,High Value
+ORD-1798,162,2025-02-15,Clothing,249.15499999999997,1,Cash,False,249.15,2025,February,Saturday,Medium Value
+ORD-1800,348,2025-04-25,Electronics,356.55,1,Credit Card,False,356.55,2025,April,Friday,Medium Value
+ORD-1801,209,2025-03-20,Home & Kitchen,84.74,1,Paypal,False,84.74,2025,March,Thursday,Low Value
+ORD-1803,142,2025-03-20,Home & Kitchen,307.29,2,Credit Card,False,614.58,2025,March,Thursday,High Value
+ORD-1804,275,2025-02-15,Electronics,217.82,1,Paypal,False,217.82,2025,February,Saturday,Medium Value
+ORD-1805,133,2025-02-15,Home & Kitchen,370.86,3,Credit Card,False,1112.58,2025,February,Saturday,High Value
+ORD-1806,139,2025-01-15,Home & Kitchen,467.84,3,Paypal,False,1403.52,2025,January,Wednesday,High Value
+ORD-1807,302,2025-04-25,Home & Kitchen,463.53,1,Credit Card,True,463.53,2025,April,Friday,Medium Value
+ORD-1808,160,2025-01-15,Unknown,230.91,1,Cash,False,230.91,2025,January,Wednesday,Medium Value
+ORD-1809,277,2025-03-20,Clothing,249.15499999999997,4,Credit Card,False,996.62,2025,March,Thursday,High Value
+ORD-1812,157,2025-02-15,Clothing,71.08,2,Paypal,False,142.16,2025,February,Saturday,Low Value
+ORD-1816,181,2025-03-20,Electronics,299.72,2,Credit Card,False,599.44,2025,March,Thursday,High Value
+ORD-1821,181,2025-01-15,Clothing,12.27,1,Paypal,False,12.27,2025,January,Wednesday,Low Value
+ORD-1822,137,2025-03-20,Electronics,173.41,1,Cash,False,173.41,2025,March,Thursday,Medium Value
+ORD-1823,226,2025-02-15,Beauty,205.1,1,Credit Card,False,205.1,2025,February,Saturday,Medium Value
+ORD-1824,118,2025-01-15,Clothing,273.32,1,Paypal,False,273.32,2025,January,Wednesday,Medium Value
+ORD-1825,263,2025-04-25,Home & Kitchen,460.73,2,Credit Card,False,921.46,2025,April,Friday,High Value
+ORD-1826,286,2025-03-20,Electronics,179.71,1,Credit Card,False,179.71,2025,March,Thursday,Medium Value
+ORD-1828,176,2025-03-20,Home & Kitchen,371.38,1,Cash,True,371.38,2025,March,Thursday,Medium Value
+ORD-1829,347,2025-04-25,Electronics,231.59,4,Paypal,False,926.36,2025,April,Friday,High Value
+ORD-1830,273,2025-04-25,Home & Kitchen,120.06,4,Credit Card,False,480.24,2025,April,Friday,Medium Value
+ORD-1831,230,2025-04-25,Electronics,248.84,5,Credit Card,False,1244.2,2025,April,Friday,High Value
+ORD-1832,301,2025-02-15,Clothing,249.15499999999997,3,Credit Card,False,747.46,2025,February,Saturday,High Value
+ORD-1834,164,2025-03-20,Beauty,254.2,1,Cash,False,254.2,2025,March,Thursday,Medium Value
+ORD-1838,337,2025-04-25,Beauty,294.49,1,Credit Card,False,294.49,2025,April,Friday,Medium Value
+ORD-1839,107,2025-02-15,Beauty,319.81,1,Paypal,False,319.81,2025,February,Saturday,Medium Value
+ORD-1841,337,2025-01-15,Electronics,335.13,2,Paypal,False,670.26,2025,January,Wednesday,High Value
+ORD-1842,333,2025-02-15,Electronics,97.24,2,Cash,False,194.48,2025,February,Saturday,Medium Value
+ORD-1844,172,2025-02-15,Unknown,82.84,1,Cash,False,82.84,2025,February,Saturday,Low Value
+ORD-1845,233,2025-04-25,Electronics,213.17,1,Cash,False,213.17,2025,April,Friday,Medium Value
+ORD-1846,206,2025-01-15,Electronics,51.82,4,Paypal,False,207.28,2025,January,Wednesday,Medium Value
+ORD-1847,188,2025-04-25,Home & Kitchen,498.47,3,Paypal,False,1495.41,2025,April,Friday,High Value
+ORD-1848,138,2025-01-15,Home & Kitchen,256.08,1,Paypal,False,256.08,2025,January,Wednesday,Medium Value
+ORD-1851,127,2025-01-15,Home & Kitchen,377.48,2,Credit Card,False,754.96,2025,January,Wednesday,High Value
+ORD-1852,196,2025-01-15,Beauty,112.85,1,Paypal,False,112.85,2025,January,Wednesday,Low Value
+ORD-1853,281,2025-01-15,Home & Kitchen,450.05,3,Credit Card,False,1350.15,2025,January,Wednesday,High Value
+ORD-1854,136,2025-02-15,Electronics,110.52,3,Credit Card,False,331.56,2025,February,Saturday,Medium Value
+ORD-1856,181,2025-02-15,Clothing,27.91,4,Cash,False,111.64,2025,February,Saturday,Low Value
+ORD-1858,286,2025-01-15,Beauty,286.77,1,Paypal,False,286.77,2025,January,Wednesday,Medium Value
+ORD-1861,288,2025-03-20,Clothing,232.11,1,Credit Card,False,232.11,2025,March,Thursday,Medium Value
+ORD-1864,222,2025-01-15,Clothing,206.37,2,Credit Card,False,412.74,2025,January,Wednesday,Medium Value
+ORD-1865,287,2025-01-15,Electronics,284.22,1,Cash,False,284.22,2025,January,Wednesday,Medium Value
+ORD-1867,349,2025-02-15,Electronics,99.14,1,Paypal,False,99.14,2025,February,Saturday,Low Value
+ORD-1869,263,2025-01-15,Electronics,473.6,3,Paypal,False,1420.8,2025,January,Wednesday,High Value
+ORD-1871,206,2025-01-15,Clothing,249.15499999999997,3,Credit Card,False,747.46,2025,January,Wednesday,High Value
+ORD-1875,117,2025-03-20,Electronics,86.51,2,Paypal,False,173.02,2025,March,Thursday,Medium Value
+ORD-1881,284,2025-03-20,Electronics,339.23,1,Credit Card,False,339.23,2025,March,Thursday,Medium Value
+ORD-1883,103,2025-01-15,Clothing,61.01,1,Cash,False,61.01,2025,January,Wednesday,Low Value
+ORD-1885,234,2025-03-20,Unknown,97.49,3,Paypal,False,292.47,2025,March,Thursday,Medium Value
+ORD-1886,160,2025-04-25,Clothing,329.85,2,Credit Card,False,659.7,2025,April,Friday,High Value
+ORD-1890,167,2025-02-15,Clothing,363.91,3,Paypal,False,1091.73,2025,February,Saturday,High Value
+ORD-1891,319,2025-01-15,Home & Kitchen,429.29,1,Credit Card,False,429.29,2025,January,Wednesday,Medium Value
+ORD-1892,306,2025-01-15,Home & Kitchen,416.81,2,Paypal,False,833.62,2025,January,Wednesday,High Value
+ORD-1893,228,2025-02-15,Home & Kitchen,204.62,1,Paypal,False,204.62,2025,February,Saturday,Medium Value
+ORD-1894,154,2025-02-15,Electronics,337.36,1,Credit Card,False,337.36,2025,February,Saturday,Medium Value
+ORD-1896,305,2025-02-15,Home & Kitchen,153.64,3,Credit Card,False,460.92,2025,February,Saturday,Medium Value
+ORD-1897,265,2025-04-25,Electronics,449.2,2,Credit Card,False,898.4,2025,April,Friday,High Value
+ORD-1900,228,2025-03-20,Electronics,111.86,2,Credit Card,False,223.72,2025,March,Thursday,Medium Value
+ORD-1901,201,2025-02-15,Electronics,23.0,1,Paypal,False,23.0,2025,February,Saturday,Low Value
+ORD-1902,137,2025-02-15,Electronics,98.9,1,Credit Card,True,98.9,2025,February,Saturday,Low Value
+ORD-1903,184,2025-04-25,Beauty,295.69,1,Credit Card,False,295.69,2025,April,Friday,Medium Value
+ORD-1904,339,2025-01-15,Clothing,216.5,1,Credit Card,True,216.5,2025,January,Wednesday,Medium Value
+ORD-1905,256,2025-01-15,Clothing,447.41,4,Paypal,False,1789.64,2025,January,Wednesday,High Value
+ORD-1909,191,2025-04-25,Home & Kitchen,196.05,2,Credit Card,False,392.1,2025,April,Friday,Medium Value
+ORD-1910,120,2025-03-20,Clothing,299.24,5,Credit Card,False,1496.2,2025,March,Thursday,High Value
+ORD-1911,341,2025-03-20,Home & Kitchen,141.35,1,Credit Card,True,141.35,2025,March,Thursday,Low Value
+ORD-1912,298,2025-04-25,Electronics,315.83,2,Paypal,False,631.66,2025,April,Friday,High Value
+ORD-1913,294,2025-03-20,Home & Kitchen,210.61,1,Paypal,False,210.61,2025,March,Thursday,Medium Value
+ORD-1914,208,2025-01-15,Electronics,280.5,1,Credit Card,True,280.5,2025,January,Wednesday,Medium Value
+ORD-1915,146,2025-03-20,Beauty,223.7,3,Credit Card,False,671.1,2025,March,Thursday,High Value
+ORD-1916,183,2025-03-20,Beauty,154.29,1,Credit Card,False,154.29,2025,March,Thursday,Medium Value
+ORD-1917,182,2025-04-25,Electronics,474.74,1,Credit Card,False,474.74,2025,April,Friday,Medium Value
+ORD-1918,134,2025-04-25,Beauty,384.17,2,Paypal,False,768.34,2025,April,Friday,High Value
+ORD-1919,295,2025-03-20,Electronics,78.66,1,Credit Card,True,78.66,2025,March,Thursday,Low Value
+ORD-1920,168,2025-02-15,Home & Kitchen,435.55,4,Credit Card,False,1742.2,2025,February,Saturday,High Value
+ORD-1921,228,2025-04-25,Electronics,248.84,3,Paypal,False,746.52,2025,April,Friday,High Value
+ORD-1924,287,2025-01-15,Electronics,218.35,4,Cash,False,873.4,2025,January,Wednesday,High Value
+ORD-1925,126,2025-03-20,Electronics,21.01,1,Paypal,False,21.01,2025,March,Thursday,Low Value
+ORD-1926,155,2025-02-15,Home & Kitchen,141.65,1,Cash,False,141.65,2025,February,Saturday,Low Value
+ORD-1927,333,2025-01-15,Home & Kitchen,275.4,1,Credit Card,False,275.4,2025,January,Wednesday,Medium Value
+ORD-1928,122,2025-03-20,Electronics,320.4,3,Credit Card,False,961.2,2025,March,Thursday,High Value
+ORD-1929,252,2025-04-25,Electronics,136.36,1,Credit Card,True,136.36,2025,April,Friday,Low Value
+ORD-1932,162,2025-02-15,Home & Kitchen,492.36,2,Credit Card,False,984.72,2025,February,Saturday,High Value
+ORD-1936,252,2025-04-25,Beauty,19.01,1,Paypal,False,19.01,2025,April,Friday,Low Value
+ORD-1937,336,2025-03-20,Home & Kitchen,458.01,4,Credit Card,False,1832.04,2025,March,Thursday,High Value
+ORD-1938,154,2025-04-25,Home & Kitchen,67.7,2,Credit Card,False,135.4,2025,April,Friday,Low Value
+ORD-1940,131,2025-04-25,Clothing,144.29,2,Paypal,False,288.58,2025,April,Friday,Medium Value
+ORD-1942,195,2025-02-15,Clothing,329.2,1,Cash,False,329.2,2025,February,Saturday,Medium Value
+ORD-1943,232,2025-04-25,Electronics,416.57,4,Cash,False,1666.28,2025,April,Friday,High Value
+ORD-1945,209,2025-02-15,Unknown,15.39,2,Credit Card,False,30.78,2025,February,Saturday,Low Value
+ORD-1946,333,2025-03-20,Electronics,77.07,2,Credit Card,False,154.14,2025,March,Thursday,Medium Value
+ORD-1948,205,2025-03-20,Electronics,438.21,1,Cash,False,438.21,2025,March,Thursday,Medium Value
+ORD-1949,157,2025-01-15,Home & Kitchen,302.73,4,Paypal,False,1210.92,2025,January,Wednesday,High Value
+ORD-1951,179,2025-02-15,Beauty,335.87,2,Paypal,False,671.74,2025,February,Saturday,High Value
+ORD-1952,196,2025-04-25,Home & Kitchen,95.93,3,Credit Card,False,287.79,2025,April,Friday,Medium Value
+ORD-1953,212,2025-03-20,Beauty,458.06,3,Paypal,False,1374.18,2025,March,Thursday,High Value
+ORD-1954,312,2025-02-15,Electronics,215.2,1,Credit Card,False,215.2,2025,February,Saturday,Medium Value
+ORD-1956,236,2025-01-15,Electronics,264.27,1,Credit Card,True,264.27,2025,January,Wednesday,Medium Value
+ORD-1957,105,2025-03-20,Electronics,33.01,1,Credit Card,False,33.01,2025,March,Thursday,Low Value
+ORD-1959,208,2025-02-15,Home & Kitchen,371.64,2,Credit Card,False,743.28,2025,February,Saturday,High Value
+ORD-1961,138,2025-02-15,Home & Kitchen,305.54,3,Paypal,False,916.62,2025,February,Saturday,High Value
+ORD-1962,249,2025-02-15,Unknown,130.22,2,Credit Card,False,260.44,2025,February,Saturday,Medium Value
+ORD-1966,269,2025-04-25,Clothing,362.33,3,Cash,False,1086.99,2025,April,Friday,High Value
+ORD-1967,186,2025-02-15,Electronics,155.59,4,Paypal,False,622.36,2025,February,Saturday,High Value
+ORD-1968,308,2025-03-20,Unknown,287.54,3,Credit Card,False,862.62,2025,March,Thursday,High Value
+ORD-1974,156,2025-02-15,Home & Kitchen,25.28,4,Credit Card,False,101.12,2025,February,Saturday,Low Value
+ORD-1977,300,2025-04-25,Beauty,35.2,1,Cash,False,35.2,2025,April,Friday,Low Value
+ORD-1978,128,2025-04-25,Home & Kitchen,253.22,3,Paypal,False,759.66,2025,April,Friday,High Value
+ORD-1981,186,2025-02-15,Home & Kitchen,387.75,1,Paypal,False,387.75,2025,February,Saturday,Medium Value
+ORD-1982,240,2025-02-15,Electronics,62.23,3,Credit Card,False,186.69,2025,February,Saturday,Medium Value
+ORD-1983,259,2025-02-15,Unknown,46.82,4,Credit Card,False,187.28,2025,February,Saturday,Medium Value
+ORD-1984,145,2025-01-15,Electronics,366.81,1,Paypal,False,366.81,2025,January,Wednesday,Medium Value
+ORD-1986,338,2025-02-15,Electronics,347.32,3,Credit Card,False,1041.96,2025,February,Saturday,High Value
+ORD-1987,211,2025-04-25,Electronics,223.07,2,Credit Card,False,446.14,2025,April,Friday,Medium Value
+ORD-1989,144,2025-03-20,Clothing,411.36,1,Credit Card,False,411.36,2025,March,Thursday,Medium Value
+ORD-1990,244,2025-03-20,Home & Kitchen,401.71,1,Cash,False,401.71,2025,March,Thursday,Medium Value
+ORD-1991,346,2025-02-15,Clothing,350.4,4,Credit Card,False,1401.6,2025,February,Saturday,High Value
+ORD-1992,203,2025-03-20,Electronics,143.35,2,Credit Card,False,286.7,2025,March,Thursday,Medium Value
+ORD-1993,184,2025-03-20,Electronics,299.21,1,Credit Card,False,299.21,2025,March,Thursday,Medium Value
+ORD-1994,293,2025-01-15,Electronics,186.88,1,Credit Card,False,186.88,2025,January,Wednesday,Medium Value
+ORD-1995,328,2025-04-25,Clothing,54.88,1,Paypal,False,54.88,2025,April,Friday,Low Value
+ORD-1996,233,2025-04-25,Clothing,459.48,1,Paypal,False,459.48,2025,April,Friday,Medium Value
+ORD-1997,207,2025-01-15,Home & Kitchen,77.04,2,Credit Card,False,154.08,2025,January,Wednesday,Medium Value
+ORD-1998,117,2025-01-15,Beauty,475.62,1,Paypal,False,475.62,2025,January,Wednesday,Medium Value
+ORD-1999,193,2025-03-20,Electronics,228.54,1,Paypal,False,228.54,2025,March,Thursday,Medium Value
