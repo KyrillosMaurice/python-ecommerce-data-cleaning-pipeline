@@ -62,6 +62,8 @@ ecommerce_cleaning_project/
 
    ---
 
+<img width="1058" height="450" alt="image" src="https://github.com/user-attachments/assets/29bf6ef7-b381-4aad-8f35-ebc000d822bf" />
+
 ## Sample Output
 
 ```text
