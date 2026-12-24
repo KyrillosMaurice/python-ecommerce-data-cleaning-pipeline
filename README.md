@@ -61,21 +61,9 @@ ecommerce_cleaning_project/
    Open `notebooks/01_pipeline_demo.ipynb` in VS Code or Jupyter to view the interactive output.
 
    ---
-
+## Sample Output
 <img width="1058" height="450" alt="image" src="https://github.com/user-attachments/assets/29bf6ef7-b381-4aad-8f35-ebc000d822bf" />
 
-## Sample Output
 
-```text
-================================================
-            DATA QUALITY REPORT
-================================================
-Raw rows ingested          : 1025
-Duplicate rows removed     : 25
-Missing prices imputed     : 35
-Invalid dates dropped      : 315
-Negative quantities fixed  : 34
-Final clean rows           : 685
-Total clean revenue        : $305,120.45
-================================================
-```
+
+
